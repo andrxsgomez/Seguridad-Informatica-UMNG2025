@@ -1,0 +1,10 @@
+{
+  "algo": "pbkdf2_sha256",
+  "iterations": 120000,
+  "users": {
+    "andres2025": {
+      "salt": "tcDU8-cWMLIbsUZuCWisZw==",
+      "hash": "53fe09993e5567a2474ec0df4fe334198e80fb1deab9cac565fb67d5237443dc"
+    }
+  }
+}
